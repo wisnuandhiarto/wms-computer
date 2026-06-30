@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="WMS Computer (Wijang Multi Sarana) - Jasa servis Komputer, Laptop, Handphone, dan Alat Elektronik tepercaya dengan prinsip transparansi (Wijang). Hubungi 085647040232.">
+    <meta name="keywords" content="servis laptop, servis komputer, servis hp, servis tv, wms computer, wijang multi sarana, servis komputer murah, reparasi handphone, elektronik">
+    <meta name="author" content="WMS Computer">
+    <title>WMS Computer - Wijang Multi Sarana | Jasa Servis Gadget & Elektronik</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="navbar-header">
+        <div class="container navbar-container">
+            <a href="#" class="brand-logo-container">
+                <!-- SVG WMS Logo (Small) -->
+                <svg class="nav-logo" viewBox="0 0 450 150" width="120" height="40">
+                    <g transform="translate(10, 10)">
+                        <!-- Eye outline -->
+                        <path class="logo-eye" d="M 10 60 Q 60 15 110 60 Q 60 105 10 60 Z" fill="none" stroke="currentColor" stroke-width="6" />
+                        <!-- Eyelashes / Electro pins -->
+                        <g class="logo-electro">
+                            <line x1="30" y1="35" x2="20" y2="15" stroke="currentColor" stroke-width="4" />
+                            <circle cx="20" cy="15" r="4.5" fill="currentColor" />
+                            
+                            <line x1="50" y1="23" x2="45" y2="3" stroke="currentColor" stroke-width="4" />
+                            <circle cx="45" cy="3" r="4.5" fill="currentColor" />
+                            
+                            <line x1="70" y1="23" x2="70" y2="3" stroke="currentColor" stroke-width="4" />
+                            <circle cx="70" cy="3" r="4.5" fill="currentColor" />
+                            
+                            <line x1="90" y1="35" x2="100" y2="15" stroke="currentColor" stroke-width="4" />
+                            <circle cx="100" cy="15" r="4.5" fill="currentColor" />
+                        </g>
+                        <!-- Gear / Retina -->
+                        <g class="logo-gear" transform="translate(60, 60)">
+                            <circle cx="0" cy="0" r="18" fill="none" stroke="currentColor" stroke-width="4" />
+                            <circle cx="0" cy="0" r="6" fill="currentColor" />
+                            <!-- Gear teeth -->
+                            <path d="M -3 -22 L 3 -22 L 4 -17 L -4 -17 Z" fill="currentColor" />
+                            <path d="M -3 22 L 3 22 L 4 17 L -4 17 Z" fill="currentColor" transform="rotate(180)" />
+                            <path d="M -3 -22 L 3 -22 L 4 -17 L -4 -17 Z" fill="currentColor" transform="rotate(45)" />
+                            <path d="M -3 -22 L 3 -22 L 4 -17 L -4 -17 Z" fill="currentColor" transform="rotate(90)" />
+                            <path d="M -3 -22 L 3 -22 L 4 -17 L -4 -17 Z" fill="currentColor" transform="rotate(135)" />
+                            <path d="M -3 -22 L 3 -22 L 4 -17 L -4 -17 Z" fill="currentColor" transform="rotate(-45)" />
+                            <path d="M -3 -22 L 3 -22 L 4 -17 L -4 -17 Z" fill="currentColor" transform="rotate(-90)" />
+                            <path d="M -3 -22 L 3 -22 L 4 -17 L -4 -17 Z" fill="currentColor" transform="rotate(-135)" />
+                        </g>
+                        <!-- Gear side connect -->
+                        <path class="logo-gear-conn" d="M 100 60 Q 120 60 130 75 Q 140 90 160 90" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+                        
+                        <!-- WMS Text -->
+                        <text x="175" y="75" class="logo-wms-text" font-family="'Share Tech Mono', monospace" font-size="62" font-weight="bold" fill="currentColor" letter-spacing="1">WMS</text>
+                        <!-- COM Text -->
+                        <text x="305" y="75" class="logo-com-text" font-family="'Share Tech Mono', monospace" font-size="45" font-weight="bold" fill="#00f0ff">.com</text>
+                        <!-- Subtitle -->
+                        <text x="175" y="105" class="logo-sub-text" font-family="'Outfit', sans-serif" font-size="10.5" font-weight="800" fill="currentColor" letter-spacing="0.2">WIJANG MULTI SARANA COMPUTER</text>
+                    </g>
+                </svg>
+            </a>
+            
+            <!-- Navbar Menu Links -->
+            <nav class="nav-menu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#layanan" class="nav-link">Layanan</a>
+                <a href="#makna-logo" class="nav-link">Makna Logo</a>
+                <a href="#visi-misi" class="nav-link">Visi & Misi</a>
+                <a href="#konsultasi" class="nav-link btn-nav-konsul">Konsultasi <i class="bi bi-chat-left-text-fill"></i></a>
+            </nav>
+            
+            <!-- Hamburger Menu for Mobile -->
+            <button class="hamburger-menu" id="hamburger-btn" aria-label="Buka Menu">
+                <i class="bi bi-list"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Overlay -->
+    <div class="mobile-nav" id="mobile-nav-overlay">
+        <button class="close-menu" id="close-menu-btn"><i class="bi bi-x-lg"></i></button>
+        <a href="#hero" class="mobile-link">Home</a>
+        <a href="#layanan" class="mobile-link">Layanan</a>
+        <a href="#makna-logo" class="mobile-link">Makna Logo</a>
+        <a href="#visi-misi" class="mobile-link">Visi & Misi</a>
+        <a href="#konsultasi" class="mobile-link btn-mobile-konsul">Konsultasi WA</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-bg-glow"></div>
+        <div class="container hero-container">
+            <div class="hero-text-content">
+                <span class="badge-tagline"><i class="bi bi-shield-check"></i> Profesional & Transparan</span>
+                <h1 class="hero-title">Solusi Servis Gadget & Elektronik <span>WMS Computer</span></h1>
+                <p class="hero-description">
+                    Wijang Multi Sarana siap melayani perbaikan Komputer, Laptop, Handphone, serta perangkat Elektronik lainnya dengan diagnosa tepat, pengerjaan cepat, dan jaminan transparansi (Wijang).
+                </p>
+                <div class="hero-actions">
+                    <a href="#konsultasi" class="btn btn-primary">Konsultasi Kerusakan <i class="bi bi-arrow-right"></i></a>
+                    <a href="#layanan" class="btn btn-secondary">Lihat Layanan</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-num">100%</span>
+                        <span class="stat-label">Transparan (Wijang)</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">0856-4704-0232</span>
+                        <span class="stat-label">Hotline WhatsApp</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-visual-content">
+                <div class="visual-card">
+                    <!-- Large Interactive SVG Logo -->
+                    <div class="logo-interactive-container">
+                        <svg class="main-logo-svg" viewBox="0 0 450 160" width="100%">
+                            <!-- Filter for Glow effects -->
+                            <defs>
+                                <filter id="glow-blue" x="-20%" y="-20%" width="140%" height="140%">
+                                    <feGaussianBlur stdDeviation="6" result="blur" />
+                                    <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                                </filter>
+                                <filter id="glow-gold" x="-20%" y="-20%" width="140%" height="140%">
+                                    <feGaussianBlur stdDeviation="8" result="blur" />
+                                    <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                                </filter>
+                            </defs>
+                            
+                            <g transform="translate(10, 15)">
+                                <!-- Eye outline (Mata) -->
+                                <path id="part-eye" class="logo-eye interactive-part" d="M 10 60 Q 60 15 110 60 Q 60 105 10 60 Z" fill="none" stroke="#ffffff" stroke-width="7" cursor="pointer" />
+                                
+                                <!-- Eyelashes / Electro pins (Elektro) -->
+                                <g id="part-electro" class="logo-electro interactive-part" cursor="pointer">
+                                    <line x1="30" y1="35" x2="20" y2="15" stroke="#ffffff" stroke-width="4.5" />
+                                    <circle cx="20" cy="15" r="5.5" fill="#ffffff" />
+                                    
+                                    <line x1="50" y1="23" x2="45" y2="3" stroke="#ffffff" stroke-width="4.5" />
+                                    <circle cx="45" cy="3" r="5.5" fill="#ffffff" />
+                                    
+                                    <line x1="70" y1="23" x2="70" y2="3" stroke="#ffffff" stroke-width="4.5" />
+                                    <circle cx="70" cy="3" r="5.5" fill="#ffffff" />
+                                    
+                                    <line x1="90" y1="35" x2="100" y2="15" stroke="#ffffff" stroke-width="4.5" />
+                                    <circle cx="100" cy="15" r="5.5" fill="#ffffff" />
+                                </g>
+                                
+                                <!-- Gear / Retina (Engineering) -->
+                                <g id="part-gear" class="logo-gear interactive-part" transform="translate(60, 60)" cursor="pointer">
+                                    <circle cx="0" cy="0" r="18" fill="none" stroke="#ffffff" stroke-width="5" />
+                                    <circle cx="0" cy="0" r="6" fill="#ffffff" />
+                                    <!-- Gear teeth -->
+                                    <path d="M -3.5 -23 L 3.5 -23 L 4.5 -18 L -4.5 -18 Z" fill="#ffffff" />
+                                    <path d="M -3.5 23 L 3.5 23 L 4.5 18 L -4.5 18 Z" fill="#ffffff" transform="rotate(180)" />
+                                    <path d="M -3.5 -23 L 3.5 -23 L 4.5 -18 L -4.5 -18 Z" fill="#ffffff" transform="rotate(45)" />
+                                    <path d="M -3.5 -23 L 3.5 -23 L 4.5 -18 L -4.5 -18 Z" fill="#ffffff" transform="rotate(90)" />
+                                    <path d="M -3.5 -23 L 3.5 -23 L 4.5 -18 L -4.5 -18 Z" fill="#ffffff" transform="rotate(135)" />
+                                    <path d="M -3.5 -23 L 3.5 -23 L 4.5 -18 L -4.5 -18 Z" fill="#ffffff" transform="rotate(-45)" />
+                                    <path d="M -3.5 -23 L 3.5 -23 L 4.5 -18 L -4.5 -18 Z" fill="#ffffff" transform="rotate(-90)" />
+                                    <path d="M -3.5 -23 L 3.5 -23 L 4.5 -18 L -4.5 -18 Z" fill="#ffffff" transform="rotate(-135)" />
+                                </g>
+                                
+                                <!-- Gear connection line -->
+                                <path d="M 100 60 Q 120 60 130 75 Q 140 90 160 90" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+                                
+                                <!-- WMS Text (Digital LED Typography) -->
+                                <g id="part-text" class="interactive-part" cursor="pointer">
+                                    <text x="175" y="75" class="logo-wms-text" font-family="'Share Tech Mono', monospace" font-size="62" font-weight="bold" fill="#ffffff" letter-spacing="1">WMS</text>
+                                    <text x="305" y="75" class="logo-com-text" font-family="'Share Tech Mono', monospace" font-size="45" font-weight="bold" fill="#00f0ff">.com</text>
+                                    <text x="175" y="105" class="logo-sub-text" font-family="'Outfit', sans-serif" font-size="10.5" font-weight="800" fill="#a8b2d1" letter-spacing="0.2">WIJANG MULTI SARANA COMPUTER</text>
+                                </g>
+                            </g>
+                        </svg>
+                    </div>
+                    <div class="interactive-tip">
+                        <i class="bi bi-hand-index-thumb"></i> Ketuk bagian logo di atas untuk melihat maknanya!
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="layanan" class="layanan-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Spesialisasi Reparasi</span>
+                <h2 class="section-title">Layanan Perbaikan Kami</h2>
+                <p class="section-subtitle">WMS Computer melayani perbaikan berbagai jenis perangkat dengan teknisi andal dan jaminan kualitas purnajual.</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Card 1: Komputer & Laptop -->
+                <div class="service-card" data-service="komputer">
+                    <div class="card-icon-box">
+                        <i class="bi bi-laptop"></i>
+                    </div>
+                    <h3>Servis Komputer & Laptop</h3>
+                    <p class="card-desc">Reparasi segala kendala hardware dan software pada PC Desktop, Laptop, Netbook, dan iMac/MacBook Anda.</p>
+                    <ul class="service-points">
+                        <li><i class="bi bi-patch-check-fill"></i> Perbaikan Motherboard & Chipset (Reball)</li>
+                        <li><i class="bi bi-patch-check-fill"></i> Ganti Layar LCD & Keyboard Laptop</li>
+                        <li><i class="bi bi-patch-check-fill"></i> Upgrade SSD & RAM (Super Cepat)</li>
+                        <li><i class="bi bi-patch-check-fill"></i> Bersihkan Kipas & Ganti Thermal Paste</li>
+                        <li><i class="bi bi-patch-check-fill"></i> Install Ulang OS & Pembersihan Virus</li>
+                    </ul>
+                    <a href="#konsultasi" class="btn-card-action" onclick="selectService('Komputer & Laptop')">Pilih Layanan & Konsultasi <i class="bi bi-chevron-right"></i></a>
+                </div>
+
+                <!-- Card 2: Handphone & Tablet -->
+                <div class="service-card" data-service="handphone">
+                    <div class="card-icon-box">
+                        <i class="bi bi-phone"></i>
+                    </div>
+                    <h3>Servis Handphone</h3>
+                    <p class="card-desc">Perbaikan cepat dan bergaransi untuk berbagai merek smartphone Android & iOS (iPhone, Samsung, Xiaomi, dll.).</p>
+                    <ul class="service-points">
+                        <li><i class="bi bi-patch-check-fill"></i> Ganti LCD Touchscreen & Kaca Depan</li>
+                        <li><i class="bi bi-patch-check-fill"></i> Ganti Baterai Original / Double Power</li>
+                        <li><i class="bi bi-patch-check-fill"></i> Perbaikan IC Power, IC Charger, & IC Audio</li>
+                        <li><i class="bi bi-patch-check-fill"></i> HP Mati Total (Matot) & Masuk Air</li>
+                        <li><i class="bi bi-patch-check-fill"></i> Software Flash, Bootloop, Bypass Akun</li>
+                    </ul>
+                    <a href="#konsultasi" class="btn-card-action" onclick="selectService('Handphone')">Pilih Layanan & Konsultasi <i class="bi bi-chevron-right"></i></a>
+                </div>
+
+                <!-- Card 3: Electronic Service -->
+                <div class="service-card" data-service="elektronik">
+                    <div class="card-icon-box">
+                        <i class="bi bi-cpu"></i>
+                    </div>
+                    <h3>Servis Elektronik</h3>
+                    <p class="card-desc">Kami juga melayani perbaikan peralatan elektronik penunjang digital dan peralatan rumah tangga modern.</p>
+                    <ul class="service-points">
+                        <li><i class="bi bi-patch-check-fill"></i> Servis TV LED / Smart TV (Mati, Gambar Hilang)</li>
+                        <li><i class="bi bi-patch-check-fill"></i> Reparasi Monitor PC (LCD/LED)</li>
+                        <li><i class="bi bi-patch-check-fill"></i> Servis Speaker Aktif, Sound System & Amp</li>
+                        <li><i class="bi bi-patch-check-fill"></i> Perbaikan Game Console (PS4, PS5, Switch)</li>
+                        <li><i class="bi bi-patch-check-fill"></i> Reparasi Papan Sirkuit / Custom PCB Elektronik</li>
+                    </ul>
+                    <a href="#konsultasi" class="btn-card-action" onclick="selectService('Elektronik')">Pilih Layanan & Konsultasi <i class="bi bi-chevron-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Logo Meaning Section -->
+    <section id="makna-logo" class="makna-logo-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Filosofi Brand</span>
+                <h2 class="section-title">Makna Logo WMS COM</h2>
+                <p class="section-subtitle">Setiap elemen logo kami mewakili komitmen pelayanan dan bidang keahlian yang kami bawa.</p>
+            </div>
+            
+            <div class="logo-explanation-grid">
+                <!-- Interactive explanation display -->
+                <div class="logo-detail-box" id="logo-detail-card">
+                    <div class="logo-detail-content active" id="detail-default">
+                        <div class="detail-icon"><i class="bi bi-info-circle-fill"></i></div>
+                        <h3>Mengenal WMS COM</h3>
+                        <p>Logo WMS Computer didesain secara teliti untuk merepresentasikan identitas, visi, dan kompetensi kami di bidang Teknologi Informasi dan Elektronik. Klik salah satu elemen visual logo di atas atau di bawah ini untuk melihat detail maknanya.</p>
+                    </div>
+                    
+                    <div class="logo-detail-content" id="detail-eye">
+                        <div class="detail-icon"><i class="bi bi-eye"></i></div>
+                        <h3>Simbol Mata ("Wijang")</h3>
+                        <p>Menggambarkan filosofi utama kata <strong>"Wijang"</strong> dalam bahasa Jawa yang berarti <strong>Jelas atau Transparan</strong>. Ini adalah janji kami kepada pelanggan: memberikan diagnosa kerusakan yang jelas, rincian biaya yang transparan, dan komunikasi pengerjaan yang terbuka tanpa ada yang disembunyikan.</p>
+                    </div>
+                    
+                    <div class="logo-detail-content" id="detail-electro">
+                        <div class="detail-icon"><i class="bi bi-lightning-charge"></i></div>
+                        <h3>Simbol Elektro (Alis Mata)</h3>
+                        <p>Alis mata yang dibentuk menyerupai pin sirkuit/komponen elektronik melambangkan **Teknologi Elektro** yang merupakan bagian tak terpisahkan dari pekerjaan WMS Computer. Kami tidak hanya menangani software, tapi juga memahami kelistrikan tingkat lanjut pada papan sirkuit perangkat Anda.</p>
+                    </div>
+                    
+                    <div class="logo-detail-content" id="detail-gear">
+                        <div class="detail-icon"><i class="bi bi-gear-wide-connected"></i></div>
+                        <h3>Simbol Engineering / Teknik (Retina Mata)</h3>
+                        <p>Retina mata berbentuk gear/roda gigi melambangkan **Keandalan Teknik (Engineering)**. Ini menunjukkan bahwa pengerjaan servis di WMS Computer dilakukan secara presisi, profesional, dan didasarkan pada metode teknis yang benar demi menghasilkan perbaikan yang tahan lama.</p>
+                    </div>
+                    
+                    <div class="logo-detail-content" id="detail-text">
+                        <div class="detail-icon"><i class="bi bi-cpu-fill"></i></div>
+                        <h3>Karakter Huruf LED Digital</h3>
+                        <p>Gaya font bertema piksel/LED digital pada tulisan **WMS** menggambarkan fleksibilitas layanan kami sebagai penyedia **Multi Sarana** di bidang digital dan perbaikan komputer modern yang terus beradaptasi dengan tren perkembangan teknologi terkini.</p>
+                    </div>
+                </div>
+
+                <div class="logo-quick-list">
+                    <button class="btn-logo-selector" onclick="activateLogoPart('eye')">
+                        <span class="sel-num">1</span>
+                        <span class="sel-title">Simbol Mata (Wijang = Jelas)</span>
+                        <i class="bi bi-chevron-right"></i>
+                    </button>
+                    <button class="btn-logo-selector" onclick="activateLogoPart('electro')">
+                        <span class="sel-num">2</span>
+                        <span class="sel-title">Simbol Elektro (Alis / Teknologi)</span>
+                        <i class="bi bi-chevron-right"></i>
+                    </button>
+                    <button class="btn-logo-selector" onclick="activateLogoPart('gear')">
+                        <span class="sel-num">3</span>
+                        <span class="sel-title">Simbol Engineering (Retina / Presisi)</span>
+                        <i class="bi bi-chevron-right"></i>
+                    </button>
+                    <button class="btn-logo-selector" onclick="activateLogoPart('text')">
+                        <span class="sel-num">4</span>
+                        <span class="sel-title">Huruf LED (Multi Sarana Digital)</span>
+                        <i class="bi bi-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visi & Misi Section -->
+    <section id="visi-misi" class="visi-misi-section">
+        <div class="visi-misi-glow"></div>
+        <div class="container">
+            <div class="visi-misi-grid">
+                <div class="visi-column">
+                    <div class="visi-header">
+                        <span class="section-tag">Komitmen Kami</span>
+                        <h2 class="section-title">Filosofi & Visi Kami</h2>
+                    </div>
+                    <div class="visi-card">
+                        <div class="philosophy-explain">
+                            <span class="quote-sign">“</span>
+                            <p class="philosophy-text">
+                                Diambil dari kata <strong>"Wijang"</strong> yang bermakna <strong>Jelas & Terang</strong>, kami meyakini bahwa bisnis reparasi yang baik dibangun di atas pondasi kejujuran. Tidak ada keluhan yang dibuat-buat, tidak ada harga yang disembunyikan.
+                            </p>
+                        </div>
+                        <div class="divider"></div>
+                        <h3>Visi WMS Computer</h3>
+                        <p class="visi-body">
+                            Menjadi pusat layanan perbaikan komputer, gadget, dan elektronika nomor satu yang mengedepankan kualitas hasil kerja berbasis teknik (engineering), keramahan pelayanan, serta transparansi mutlak kepada setiap pelanggan.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="misi-column">
+                    <div class="misi-header">
+                        <h2 class="section-title">Misi Pelayanan</h2>
+                    </div>
+                    
+                    <div class="misi-list">
+                        <div class="misi-item">
+                            <div class="misi-num">01</div>
+                            <div class="misi-desc">
+                                <h4>Diagnosa yang Akurat & Terbuka</h4>
+                                <p>Menjelaskan secara terperinci setiap jenis kerusakan dan langkah perbaikan yang dibutuhkan kepada pelanggan sebelum proses pengerjaan dimulai.</p>
+                            </div>
+                        </div>
+                        <div class="misi-item">
+                            <div class="misi-num">02</div>
+                            <div class="misi-desc">
+                                <h4>Keahlian & Keamanan Perangkat</h4>
+                                <p>Menjamin setiap unit servis ditangani oleh teknisi yang kompeten di bidang elektro dan teknik mekanis dengan menjaga keamanan data penting milik pelanggan.</p>
+                            </div>
+                        </div>
+                        <div class="misi-item">
+                            <div class="misi-num">03</div>
+                            <div class="misi-desc">
+                                <h4>Kualitas Suku Cadang & Garansi Nyata</h4>
+                                <p>Menggunakan komponen cadangan terbaik serta memberikan jaminan garansi yang mudah diklaim sebagai bentuk pertanggungjawaban servis.</p>
+                            </div>
+                        </div>
+                        <div class="misi-item">
+                            <div class="misi-num">04</div>
+                            <div class="misi-desc">
+                                <h4>Dukungan Konsultasi Berkelanjutan</h4>
+                                <p>Menyediakan layanan konsultasi pasca-servis secara gratis melalui WhatsApp untuk membantu pelanggan mengoptimalkan kinerja perangkat mereka.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Consultation Form Section -->
+    <section id="konsultasi" class="konsultasi-section">
+        <div class="container">
+            <div class="konsultasi-wrapper">
+                <div class="konsultasi-info">
+                    <div class="info-tag"><i class="bi bi-chat-dots-fill"></i> Konsultasi Online Gratis</div>
+                    <h2>Tanya Teknisi Sekarang</h2>
+                    <p>Punya masalah dengan laptop lemot, handphone pecah, atau TV mati total? Isi form konsultasi di samping. Sistem akan memformat keluhan Anda secara otomatis untuk langsung didiskusikan via WhatsApp dengan teknisi WMS Computer.</p>
+                    
+                    <div class="contact-quick-list">
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="bi bi-whatsapp"></i></div>
+                            <div>
+                                <span>Hubungi WhatsApp</span>
+                                <strong>0856 4704 0232</strong>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="bi bi-clock"></i></div>
+                            <div>
+                                <span>Jam Operasional Servis</span>
+                                <strong>Senin - Sabtu (09.00 - 18.00 WIB)</strong>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="bi bi-geo-alt"></i></div>
+                            <div>
+                                <span>Lokasi Kami</span>
+                                <strong>Solo & Sekitarnya</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="konsultasi-form-container">
+                    <div class="form-title-bar">
+                        <h3>Formulir Konsultasi Servis</h3>
+                        <p>Lengkapi data di bawah ini:</p>
+                    </div>
+                    
+                    <form id="wa-consultation-form" onsubmit="sendWhatsAppMessage(event)">
+                        <!-- Step 1: Kategori Layanan -->
+                        <div class="form-group">
+                            <label for="device-category"><i class="bi bi-layers"></i> Kategori Perangkat</label>
+                            <select id="device-category" required onchange="updateBrandPlaceholder()">
+                                <option value="" disabled selected>-- Pilih Jenis Layanan --</option>
+                                <option value="Komputer & Laptop">Servis Komputer / Laptop</option>
+                                <option value="Handphone">Servis Handphone / Tablet</option>
+                                <option value="Elektronik">Servis Alat Elektronik Lainnya</option>
+                            </select>
+                        </div>
+                        
+                        <!-- Step 2: Merek & Tipe -->
+                        <div class="form-group">
+                            <label for="device-brand"><i class="bi bi-tag"></i> Merek & Tipe Perangkat</label>
+                            <input type="text" id="device-brand" placeholder="Contoh: ASUS ROG Strix G15, iPhone 11, TV LG 32 Inch" required>
+                        </div>
+                        
+                        <!-- Step 3: Keluhan Utama -->
+                        <div class="form-group">
+                            <label for="device-problem"><i class="bi bi-exclamation-triangle"></i> Keluhan / Kerusakan</label>
+                            <select id="device-problem" required>
+                                <option value="" disabled selected>-- Pilih Jenis Kerusakan --</option>
+                                <option value="Mati Total / No Power">Mati Total (Tidak bisa menyala sama sekali)</option>
+                                <option value="Layar Rusak / LCD Pecah / Blank">Layar Rusak / LCD Pecah / Blank</option>
+                                <option value="Sering Restart / Bootloop">Sering Restart / Hang / Bootloop</option>
+                                <option value="Kena Air / Korosi Cairan">Kena Air / Kemasukan Cairan</option>
+                                <option value="Baterai Drop / Tidak Bisa Di-charge">Baterai Drop / Tidak Bisa Di-charge</option>
+                                <option value="Kinerja Lambat / Butuh Upgrade / Install Ulang">Kinerja Lambat / Lemot (Butuh SSD/RAM/Install Ulang)</option>
+                                <option value="Kerusakan Fisik Lainnya / Casing / Engsel">Kerusakan Fisik Lainnya (Casing/Engsel/Konektor)</option>
+                                <option value="Lainnya (Tulis detail di kolom deskripsi)">Masalah Lainnya (Jelaskan di bawah)</option>
+                            </select>
+                        </div>
+                        
+                        <!-- Step 4: Deskripsi Tambahan -->
+                        <div class="form-group">
+                            <label for="customer-notes"><i class="bi bi-pencil-square"></i> Deskripsi Tambahan & Kronologi (Opsional)</label>
+                            <textarea id="customer-notes" rows="3" placeholder="Jelaskan kronologi kejadian atau gejala tambahan secara detail..."></textarea>
+                        </div>
+
+                        <!-- Step 5: Nama Klien -->
+                        <div class="form-group">
+                            <label for="customer-name"><i class="bi bi-person"></i> Nama Anda</label>
+                            <input type="text" id="customer-name" placeholder="Masukkan nama Anda" required>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-submit-wa">
+                            <span>Hubungi Teknisi via WhatsApp</span> <i class="bi bi-whatsapp"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Address, Location & Hours Section -->
+    <section class="lokasi-section">
+        <div class="container">
+            <div class="lokasi-grid">
+                <div class="lokasi-text">
+                    <span class="section-tag">Kunjungi Workshop Kami</span>
+                    <h2 class="section-title">Alamat & Lokasi WMS Computer</h2>
+                    <p>Silakan bawa perangkat Anda yang bermasalah langsung ke workshop kami untuk pemeriksaan gratis. Teknisi kami siap melakukan pengecekan menyeluruh di depan Anda demi menjaga komitmen transparansi.</p>
+                    
+                    <div class="location-details-box">
+                        <div class="loc-detail-item">
+                            <i class="bi bi-geo-alt-fill"></i>
+                            <div>
+                                <h4>Alamat Workshop</h4>
+                                <p>Wijang Multi Sarana (WMS Computer)<br>Solo, Jawa Tengah, Indonesia</p>
+                            </div>
+                        </div>
+                        
+                        <div class="loc-detail-item">
+                            <i class="bi bi-telephone-inbound-fill"></i>
+                            <div>
+                                <h4>Nomor Telepon / WA</h4>
+                                <p>0856-4704-0232</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="https://maps.app.goo.gl/rivUUYYHUdeJMuMK6" target="_blank" rel="noopener noreferrer" class="btn btn-secondary map-btn">
+                        <i class="bi bi-map-fill"></i> Buka di Google Maps
+                    </a>
+                </div>
+                
+                <div class="lokasi-map-container">
+                    <div class="map-card-wrapper">
+                        <!-- Custom designed premium Map representation with exact link -->
+                        <div class="map-visual-placeholder">
+                            <div class="map-bg-effect"></div>
+                            <div class="map-content-inside">
+                                <i class="bi bi-geo-fill map-pulse-icon"></i>
+                                <h3>WMS Computer (Wijang Multi Sarana)</h3>
+                                <p>Klik tombol di bawah ini untuk melihat navigasi rute langsung ke lokasi workshop kami di Google Maps.</p>
+                                <a href="https://maps.app.goo.gl/rivUUYYHUdeJMuMK6" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                                    <i class="bi bi-compass"></i> Navigasi Google Maps
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <div class="brand-logo-container">
+                    <!-- SVG WMS Logo (Small) for Footer -->
+                    <svg class="footer-logo" viewBox="0 0 450 150" width="150" height="50">
+                        <g transform="translate(10, 10)">
+                            <path class="logo-eye" d="M 10 60 Q 60 15 110 60 Q 60 105 10 60 Z" fill="none" stroke="#ffffff" stroke-width="6" />
+                            <g class="logo-electro">
+                                <line x1="30" y1="35" x2="20" y2="15" stroke="#ffffff" stroke-width="4" />
+                                <circle cx="20" cy="15" r="4.5" fill="#ffffff" />
+                                <line x1="50" y1="23" x2="45" y2="3" stroke="#ffffff" stroke-width="4" />
+                                <circle cx="45" cy="3" r="4.5" fill="#ffffff" />
+                                <line x1="70" y1="23" x2="70" y2="3" stroke="#ffffff" stroke-width="4" />
+                                <circle cx="70" cy="3" r="4.5" fill="#ffffff" />
+                                <line x1="90" y1="35" x2="100" y2="15" stroke="#ffffff" stroke-width="4" />
+                                <circle cx="100" cy="15" r="4.5" fill="#ffffff" />
+                            </g>
+                            <g class="logo-gear" transform="translate(60, 60)">
+                                <circle cx="0" cy="0" r="18" fill="none" stroke="#ffffff" stroke-width="4" />
+                                <circle cx="0" cy="0" r="6" fill="#ffffff" />
+                                <path d="M -3 -22 L 3 -22 L 4 -17 L -4 -17 Z" fill="#ffffff" />
+                                <path d="M -3 22 L 3 22 L 4 17 L -4 17 Z" fill="#ffffff" transform="rotate(180)" />
+                                <path d="M -3 -22 L 3 -22 L 4 -17 L -4 -17 Z" fill="#ffffff" transform="rotate(45)" />
+                                <path d="M -3 -22 L 3 -22 L 4 -17 L -4 -17 Z" fill="#ffffff" transform="rotate(90)" />
+                                <path d="M -3 -22 L 3 -22 L 4 -17 L -4 -17 Z" fill="#ffffff" transform="rotate(135)" />
+                                <path d="M -3 -22 L 3 -22 L 4 -17 L -4 -17 Z" fill="#ffffff" transform="rotate(-45)" />
+                                <path d="M -3 -22 L 3 -22 L 4 -17 L -4 -17 Z" fill="#ffffff" transform="rotate(-90)" />
+                                <path d="M -3 -22 L 3 -22 L 4 -17 L -4 -17 Z" fill="#ffffff" transform="rotate(-135)" />
+                            </g>
+                            <path d="M 100 60 Q 120 60 130 75 Q 140 90 160 90" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+                            <text x="175" y="75" class="logo-wms-text" font-family="'Share Tech Mono', monospace" font-size="62" font-weight="bold" fill="#ffffff" letter-spacing="1">WMS</text>
+                            <text x="305" y="75" class="logo-com-text" font-family="'Share Tech Mono', monospace" font-size="45" font-weight="bold" fill="#00f0ff">.com</text>
+                            <text x="175" y="105" class="logo-sub-text" font-family="'Outfit', sans-serif" font-size="10.5" font-weight="800" fill="#a8b2d1" letter-spacing="0.2">WIJANG MULTI SARANA COMPUTER</text>
+                        </g>
+                    </svg>
+                </div>
+                <p>Wijang Multi Sarana - Pusat Layanan Reparasi Komputer, Handphone, dan Elektronika Terpercaya. Transparansi diagnosa adalah prioritas utama kami.</p>
+                <div class="social-icons">
+                    <a href="https://wa.me/6285647040232" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp"></i></a>
+                    <a href="https://maps.app.goo.gl/rivUUYYHUdeJMuMK6" aria-label="Google Maps" target="_blank" rel="noopener noreferrer"><i class="bi bi-geo-alt"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Navigasi</h4>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#layanan">Layanan Servis</a></li>
+                    <li><a href="#makna-logo">Makna Logo WMS</a></li>
+                    <li><a href="#visi-misi">Visi & Misi</a></li>
+                    <li><a href="#konsultasi">Form Konsultasi</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-contact">
+                <h4>Informasi Kontak</h4>
+                <p><i class="bi bi-geo-alt-fill"></i> Solo, Jawa Tengah</p>
+                <p><i class="bi bi-telephone-fill"></i> 0856-4704-0232 (WhatsApp)</p>
+                <p><i class="bi bi-clock-fill"></i> Senin - Sabtu (09.00 - 18.00)</p>
+                <p><i class="bi bi-envelope-fill"></i> contact@wmscomputer.com</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <p>&copy; 2026 WMS Computer. All Rights Reserved. Wijang Multi Sarana.</p>
+                <p>Designed with <i class="bi bi-heart-fill" style="color: red;"></i> for WMS COM</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/6285647040232?text=Halo%20WMS%20Computer%2C%20saya%20ingin%20konsultasi%20mengenai%20servis%20perangkat%20saya." 
+       class="floating-whatsapp-btn" 
+       target="_blank" 
+       rel="noopener noreferrer" 
+       aria-label="Konsultasi WhatsApp">
+        <i class="bi bi-whatsapp"></i>
+        <span class="tooltip-text">Konsultasi WA</span>
+    </a>
+
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
